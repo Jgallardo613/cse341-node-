@@ -1,0 +1,5 @@
+GET http://localhost:8080/contacts
+
+###
+
+GET http://localhost:8080/contacts/6a46f94b5f4546a31c0f1239
