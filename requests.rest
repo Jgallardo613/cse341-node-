@@ -3,3 +3,41 @@ GET http://localhost:8080/contacts
 ###
 
 GET http://localhost:8080/contacts/6a46f94b5f4546a31c0f1239
+###
+POST http://localhost:8080/contacts
+Content-Type: application/json
+
+{
+  "firstName": "Sarah",
+  "lastName": "Chen",
+  "email": "sarah@example.com",
+  "favoriteColor": "purple",
+  "birthday": "1993-04-12"
+}
+
+###
+POST http://localhost:8080/contacts
+Content-Type: application/json
+
+{
+  "firstName": "David",
+  "lastName": "Kim",
+  "email": "david@example.com",
+  "favoriteColor": "orange",
+  "birthday": "1988-11-30"
+}
+
+###
+PUT http://localhost:8080/contacts/6a5048a91e34ec12b9946a21
+Content-Type: application/json
+
+{
+  "firstName": "Jeffrey",
+  "lastName": "Gallardo",
+  "email": "jeffrey@example.com",
+  "favoriteColor": "blue",
+  "birthday": "1991-03-06"
+}
+
+###
+DELETE http://localhost:8080/contacts/6a5048df1e34ec12b9946a27
