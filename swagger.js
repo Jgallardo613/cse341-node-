@@ -5,8 +5,8 @@ const doc = {
     title: 'Contacts API',
     description: 'API documentation for the Contacts API (CSE 341 W02 Project)',
   },
-  host: 'localhost:8080',
-  schemes: ['http'],
+  host: 'cse341-node-bd6w.onrender.com',
+  schemes: ['https'],
 };
 
 const outputFile = './swagger.json';
